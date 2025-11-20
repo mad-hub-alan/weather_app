@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <!-- displays site properly based on user's device -->
+
+    <link
+      rel="icon"
+      type="image/png"
+      sizes="32x32"
+      href="./assets/images/favicon-32x32.png"
+    />
+
+    <title>Weather app</title>
+    <link rel="stylesheet" href="style.css">
+  </head>
+  <body>
+    <!-- Main Container -->
+    <div id="container">
+      <!-- Heading Area -->
+      <div id="head-area">
+        <div>
+          <img src="./assets/images/logo.svg" alt="logo" />
+        </div>
+        <div>
+          <button id="head-btn" class="btn">
+            <img class="btn-img" src="./assets/images/icon-units.svg" alt="units" />
+            <p>Units</p>
+            <img class="btn-img" src="./assets/images/icon-dropdown.svg" alt="" />
+          </button>
+        </div>
+      </div>
+
+      <!-- Search Area -->
+      <div id="search-area">
+        <h1 id="search-head">How's the sky looking today?</h1>
+        <div id="search-box-area" class="df g-2">
+          <div id="error">
+            <input type="text" name="city" id="city" placeholder="Search for a place..."/>
+          </div>
+          <button id="city-search-btn" class="fs-1">Search</button>
+        </div>
+        <!-- <p id="error-display-area"></p> -->
+      </div>
+      
+      <!-- Main Display Area -->
+      <div id="display-area" class="g-3">
+        <!-- Left Display -->
+        <div id="display-left">
+          <!-- Main Weather Display -->
+          <div id="main-display">
+            <div id="city-info" class="df fdc g-1">
+              <h3 id="city-name" class="fs-2"><pre>   ---</pre></h3>
+              <h6 id="date" class="fs-1"><pre>       ---</pre></h6>
+            </div>
+            <div id="main-temp-area" class="df aic">
+              <div id="main-temp-logo">
+                <img id="temp_logo" src="" alt="">
+              </div>
+              <h1 id="main-temp-text" class="fs-5"><pre>-- </pre></h1>
+            </div>
+          </div>
+          
+          <!-- Sub Weather Display -->
+          <div id="sub-display" class="df jcsb g-1">
+            <div class="sub-display-box">
+              <p>Feels Like</p>
+              <h2 id="feels-like">--</h2>
+            </div>
+            <div class="sub-display-box">
+              <p>Humidity</p>
+              <h2 id="humidity">--</h2>
+            </div>
+            <div class="sub-display-box">
+              <p>Wind</p>
+              <h2 id="wind-speed">--</h2>
+            </div>
+            <div class="sub-display-box">
+              <p>Precipitation</p>
+              <h2 id="precipitation">--</h2>
+            </div>
+          </div>
+
+          <!-- Daily Forecast Area -->
+          <div id="daily-forecast-area" class="df fdc g-1"> 
+            <div>
+              <h2 id="daily-forecast-head" class="">Daily forecast</h2>
+            </div>
+            <div id="daily-forecast-box-container" class="df g-1">
+                <!--  -->
+            </div>
+          </div>
+        </div>
+        <!-- Display Right Area -->
+        <div id="display-right" class="df fdc g-1">
+          <!-- Hourly Forecast -->
+          <div id="hourly-forecast-head-area" class="df jcsb aic">
+            <h3 id="hourly-forecast-head">Hourly forecast</h3>
+            <button id="hourly-forecast-day-btn">
+              Tuesday <img class="btn-img" src="./assets/images/icon-dropdown.svg" alt="" />
+            </button>
+          </div>
+          
+          <div id="hourly-forecast-box-container" class="hfc df fdc g-1">
+              <!--  -->
+          </div>
+        </div>
+      </div>
+    </div>
+    <script src="script.js"></script>
+    <script src="validation.js"></script>
+  </body>
+</html>
